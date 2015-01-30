@@ -1,6 +1,6 @@
 ## 모듈 실행 환경
 
-> * XpressEngine 1.7.x
+* XpressEngine 1.7.x
 * PHP 5.3.0 이상
 * 기타 라이브러리 및 SQL은 [XpressEngine 실행 환경](https://www.xpressengine.com/about)에 따름
 
